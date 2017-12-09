@@ -14,7 +14,7 @@ Index | Book | Number | Type | Title
 
 The song table includes entries for all tho songs from all the possible songbooks which might be referenced for the parish. The index is a unique identifier which can be used as a foreign key from the suggestions table. The book is an identifier for the songbook it is found in. If an abbreviation (as above) is used for the songbook,  we might want to have a table giving the printable name of the book keyed to the abbreviation. The number is the value printed for the number of the song in the book and the Title is the printed title to be used.
 
-[[Converting Song Table|Convert-Song-Table]]
+[[Converting Song Table|Converting-Song-Table]]
 
 ## Suggestions
 
