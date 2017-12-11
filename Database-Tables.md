@@ -25,6 +25,8 @@ C | 30th Sunday in Ordinary Time | 1 | Local
 
 The table gives a list of suggestions based on the liturgical year and the event. The origin of the suggestion is kept, as that will allow replacing the suggestions from a particular origin; e.g. a new edition of the suggestions, or to limit the desired suggestion to a particular set of origins. 
 
+[[Converting Suggestion Table|Converting-Suggestion-Table]]
+
 ## Templates
 
 Identifier | Template Format | Template Text
